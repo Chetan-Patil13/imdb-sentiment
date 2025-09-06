@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+pandas
+joblib
+datasets
+transformers         # optional later if you want transformer-based models
+python-multipart     # for form handling if needed
